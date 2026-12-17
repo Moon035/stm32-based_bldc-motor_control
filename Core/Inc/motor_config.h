@@ -1,0 +1,7 @@
+
+#ifndef INC_MOTOR_CONFIG_H_
+#define INC_MOTOR_CONFIG_H_
+
+#define MOTOR_OVERCURRENT_LIMIT_A 12.0f
+
+#endif /* INC_MOTOR_CONFIG_H_ */
